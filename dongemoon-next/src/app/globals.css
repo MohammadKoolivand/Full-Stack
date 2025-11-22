@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 500;
+  src: url('/fonts/IRANSansXFaNum-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  src: url('/fonts/Poppins-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: Lamon;
+  font-style: normal;
+  font-weight: 500;
+  src: url('/fonts/Lamon-Regular.ttf') format('truetype');
+}
+
+:root {
+  font-family: 'Poppins', 'IRANSans', sans-serif;
+}
+
+html[lang='fa'] {
+  font-family: 'IRANSans', 'Poppins', sans-serif;
+}

@@ -1,0 +1,7 @@
+/dongemoon-back/node_modules
+/dongemoon-vite/node_modules
+/dongemoon-next/node_modules
+
+/dongemoon-back/.env
+/dongemoon-vite/.env
+/dongemoon-next/.env

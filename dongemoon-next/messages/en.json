@@ -1,0 +1,11 @@
+{
+  "Misc": {
+    "Modal": {
+      "cancel": "Cancel",
+      "submit": "Submit"
+    }
+  },
+  "HomePage": {
+    "title": "Hello world!"
+  }
+}
